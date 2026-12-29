@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.391866,37.613879,-122.391866,37.613879",
-    "geom:latitude": 37.61387859416066,
-    "geom:longitude": -122.39186628023575,
+    "geom:latitude": 37.613879,
+    "geom:longitude": -122.391866,
     "millsfield:wayfinding_detail": "PRK",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -42,7 +42,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671820681,
-    "wof:geomhash": "9a770456df88b58508d6ca89801bab95",
+    "wof:geomhash": "6b98e197d2583e4389228fe5308df10d",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791949,
@@ -66,7 +66,7 @@
       }
     ],
     "wof:id": 1796903605,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain Garage A Red Line",
     "wof:parent_id": 1729791949,
     "wof:placetype": "venue",
@@ -80,10 +80,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.39186628023575,
-    37.61387859416066,
-    -122.39186628023575,
-    37.61387859416066
+    -122.391866,
+    37.613879,
+    -122.391866,
+    37.613879
   ],
-  "geometry": {"coordinates":[-122.39186628023575,37.61387859416066],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.391866,37.613879]}
 }

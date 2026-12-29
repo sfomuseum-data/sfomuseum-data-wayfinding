@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.389540,37.616697,-122.389540,37.616697",
-    "geom:latitude": 37.616696820978746,
-    "geom:longitude": -122.3895404706656,
+    "geom:latitude": 37.616697,
+    "geom:longitude": -122.38954,
     "millsfield:wayfinding_detail": "ITB",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -42,7 +42,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671674951,
-    "wof:geomhash": "6c3543354ae767bbe67aa16bee44a2d9",
+    "wof:geomhash": "1cbda6895925f49bd4d7d3c2f246dd66",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791965,
@@ -66,7 +66,7 @@
       }
     ],
     "wof:id": 1796889583,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "Air Train International Terminal G Blue Line",
     "wof:parent_id": 1729791965,
     "wof:placetype": "venue",
@@ -80,10 +80,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.3895404706656,
-    37.616696820978746,
-    -122.3895404706656,
-    37.616696820978746
+    -122.38954,
+    37.616697,
+    -122.38954,
+    37.616697
   ],
-  "geometry": {"coordinates":[-122.3895404706656,37.616696820978746],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.38954,37.616697]}
 }

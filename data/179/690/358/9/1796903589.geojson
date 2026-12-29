@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.389470,37.616589,-122.389470,37.616589",
-    "geom:latitude": 37.61658853110363,
-    "geom:longitude": -122.38947028176744,
+    "geom:latitude": 37.616589,
+    "geom:longitude": -122.38947,
     "millsfield:wayfinding_detail": "ITB",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -42,7 +42,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671820676,
-    "wof:geomhash": "ecf9ca4f3a379e36bb448e4b4f1942fb",
+    "wof:geomhash": "82547cabcc24d725f24ddf1b45c249d7",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791965,
@@ -66,7 +66,7 @@
       }
     ],
     "wof:id": 1796903589,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain International Terminal G Red Line",
     "wof:parent_id": 1729791965,
     "wof:placetype": "venue",
@@ -80,10 +80,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.38947028176744,
-    37.61658853110363,
-    -122.38947028176744,
-    37.61658853110363
+    -122.38947,
+    37.616589,
+    -122.38947,
+    37.616589
   ],
-  "geometry": {"coordinates":[-122.38947028176744,37.61658853110363],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.38947,37.616589]}
 }

@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.389266,37.616695,-122.389266,37.616695",
-    "geom:latitude": 37.61669463945378,
-    "geom:longitude": -122.38926589835775,
+    "geom:latitude": 37.616695,
+    "geom:longitude": -122.389266,
     "millsfield:wayfinding_detail": "DEP",
     "millsfield:wayfinding_kind": "ITB",
     "mz:is_current": 0,
@@ -40,7 +40,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671820676,
-    "wof:geomhash": "ec92c2fb5664c18f2d34b5d831a2e961",
+    "wof:geomhash": "3ff325aa1b10f603472f4c88884f7f73",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791965,
@@ -64,7 +64,7 @@
       }
     ],
     "wof:id": 1796903591,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "International Terminal Main Hall G Side AirTrain Stairs",
     "wof:parent_id": 1729791965,
     "wof:placetype": "venue",
@@ -78,10 +78,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.38926589835775,
-    37.61669463945378,
-    -122.38926589835775,
-    37.61669463945378
+    -122.389266,
+    37.616695,
+    -122.389266,
+    37.616695
   ],
-  "geometry": {"coordinates":[-122.38926589835775,37.61669463945378],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389266,37.616695]}
 }

@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.393689,37.613374,-122.393689,37.613374",
-    "geom:latitude": 37.613373590207175,
-    "geom:longitude": -122.39368928787756,
+    "geom:latitude": 37.613374,
+    "geom:longitude": -122.393689,
     "millsfield:wayfinding_detail": "GHH",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -41,7 +41,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671820689,
-    "wof:geomhash": "dc212d31796c7eb7bc84d50b8acc3a76",
+    "wof:geomhash": "aca0668295e7aa3909a230aa20591dd7",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791967,
@@ -65,7 +65,7 @@
       }
     ],
     "wof:id": 1796903625,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain Hotel Grand Hyatt Escalator",
     "wof:parent_id": 1729791967,
     "wof:placetype": "venue",
@@ -79,10 +79,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.39368928787756,
-    37.613373590207175,
-    -122.39368928787756,
-    37.613373590207175
+    -122.393689,
+    37.613374,
+    -122.393689,
+    37.613374
   ],
-  "geometry": {"coordinates":[-122.39368928787756,37.613373590207175],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.393689,37.613374]}
 }

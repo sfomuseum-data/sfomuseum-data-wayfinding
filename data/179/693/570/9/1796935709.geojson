@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.393329,37.613435,-122.393329,37.613435",
-    "geom:latitude": 37.613435201247555,
-    "geom:longitude": -122.39332890371237,
+    "geom:latitude": 37.613435,
+    "geom:longitude": -122.393329,
     "millsfield:wayfinding_detail": "GHH",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -40,7 +40,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1672275093,
-    "wof:geomhash": "ab7d023deae94a4b373e5ece0fb92a55",
+    "wof:geomhash": "e0de4de1a63a9e16771cbd9d2eb31151",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791967,
@@ -64,7 +64,7 @@
       }
     ],
     "wof:id": 1796935709,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain Grand Hyatt Hotel Station",
     "wof:parent_id": 1729791967,
     "wof:placetype": "venue",
@@ -78,10 +78,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.39332890371237,
-    37.613435201247555,
-    -122.39332890371237,
-    37.613435201247555
+    -122.393329,
+    37.613435,
+    -122.393329,
+    37.613435
   ],
-  "geometry": {"coordinates":[-122.39332890371237,37.613435201247555],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.393329,37.613435]}
 }

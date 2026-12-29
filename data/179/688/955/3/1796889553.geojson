@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.399470,37.621676,-122.399470,37.621676",
-    "geom:latitude": 37.62167590883182,
-    "geom:longitude": -122.39947023374233,
+    "geom:latitude": 37.621676,
+    "geom:longitude": -122.39947,
     "millsfield:wayfinding_detail": "SFO",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -41,7 +41,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671674941,
-    "wof:geomhash": "0b44cd115b5396c3739497b71c097743",
+    "wof:geomhash": "cdf73a6916bc97af450e8b396661b42d",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791951,
@@ -65,7 +65,7 @@
       }
     ],
     "wof:id": 1796889553,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain Westfield Road Station (Outbound)",
     "wof:parent_id": 1729791951,
     "wof:placetype": "venue",
@@ -79,10 +79,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.39947023374233,
-    37.62167590883182,
-    -122.39947023374233,
-    37.62167590883182
+    -122.39947,
+    37.621676,
+    -122.39947,
+    37.621676
   ],
-  "geometry": {"coordinates":[-122.39947023374233,37.62167590883182],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.39947,37.621676]}
 }

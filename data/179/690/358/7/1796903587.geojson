@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.389124,37.616731,-122.389124,37.616731",
-    "geom:latitude": 37.616731021945235,
-    "geom:longitude": -122.3891240066411,
+    "geom:latitude": 37.616731,
+    "geom:longitude": -122.389124,
     "millsfield:wayfinding_detail": "DEP",
     "millsfield:wayfinding_kind": "ITB",
     "mz:is_current": 0,
@@ -41,7 +41,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671820675,
-    "wof:geomhash": "c6d273f9eb4475dd29896e05663a5521",
+    "wof:geomhash": "753f5f5c43dfb0860c208ca5a23abddd",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791965,
@@ -65,7 +65,7 @@
       }
     ],
     "wof:id": 1796903587,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "International Terminal Main Hall G Side 3rd - 2nd Stairs",
     "wof:parent_id": 1729791965,
     "wof:placetype": "venue",
@@ -79,10 +79,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.3891240066411,
-    37.616731021945235,
-    -122.3891240066411,
-    37.616731021945235
+    -122.389124,
+    37.616731,
+    -122.389124,
+    37.616731
   ],
-  "geometry": {"coordinates":[-122.3891240066411,37.616731021945235],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389124,37.616731]}
 }

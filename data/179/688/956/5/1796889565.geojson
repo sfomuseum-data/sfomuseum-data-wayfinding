@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.391827,37.613789,-122.391827,37.613789",
-    "geom:latitude": 37.613788971933225,
-    "geom:longitude": -122.39182669700823,
+    "geom:latitude": 37.613789,
+    "geom:longitude": -122.391827,
     "millsfield:wayfinding_detail": "PRK",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -42,7 +42,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671674945,
-    "wof:geomhash": "1ebf677b7e9670fc12eadc9b2eafc236",
+    "wof:geomhash": "51c6f566edfffcb2e954d38decb1bd1f",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791949,
@@ -66,7 +66,7 @@
       }
     ],
     "wof:id": 1796889565,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain Garage A Blue Line",
     "wof:parent_id": 1729791949,
     "wof:placetype": "venue",
@@ -80,10 +80,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.39182669700823,
-    37.613788971933225,
-    -122.39182669700823,
-    37.613788971933225
+    -122.391827,
+    37.613789,
+    -122.391827,
+    37.613789
   ],
-  "geometry": {"coordinates":[-122.39182669700823,37.613788971933225],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.391827,37.613789]}
 }

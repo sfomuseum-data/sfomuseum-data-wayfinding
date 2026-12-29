@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.391932,37.613835,-122.391932,37.613835",
-    "geom:latitude": 37.61383517949571,
-    "geom:longitude": -122.3919316583105,
+    "geom:latitude": 37.613835,
+    "geom:longitude": -122.391932,
     "millsfield:wayfinding_detail": "PRK",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -39,7 +39,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1672858744,
-    "wof:geomhash": "8ebf4a62cdc669a3eb919db6ee64a2ba",
+    "wof:geomhash": "5b91ca0f10a176289608e14c0e97c039",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791949,
@@ -63,7 +63,7 @@
       }
     ],
     "wof:id": 1796982263,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain Garage A Station",
     "wof:parent_id": 1729791949,
     "wof:placetype": "venue",
@@ -77,10 +77,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.3919316583105,
-    37.61383517949571,
-    -122.3919316583105,
-    37.61383517949571
+    -122.391932,
+    37.613835,
+    -122.391932,
+    37.613835
   ],
-  "geometry": {"coordinates":[-122.3919316583105,37.61383517949571],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.391932,37.613835]}
 }

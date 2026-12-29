@@ -8,8 +8,8 @@
     "edtf:inception": "2024-11-05",
     "geom:area": 0,
     "geom:bbox": "-122.388975,37.617426,-122.388975,37.617426",
-    "geom:latitude": 37.61742634977798,
-    "geom:longitude": -122.38897517491237,
+    "geom:latitude": 37.617426,
+    "geom:longitude": -122.388975,
     "mz:is_current": 1,
     "sfo:level": 2,
     "sfomuseum:placetype": "waypoint",
@@ -41,7 +41,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1732226843,
-    "wof:geomhash": "80fdc89f72bd275393608038bc6f8ff9",
+    "wof:geomhash": "42e99a10175d7386236b0b6e2a718cb1",
     "wof:hierarchy": [
       {
         "building_id": 1947304067,
@@ -69,19 +69,21 @@
       }
     ],
     "wof:id": 1947330467,
-    "wof:lastmodified": 1752774437,
+    "wof:lastmodified": 1798585699,
     "wof:name": "Gate G to Gate F Walkway G-Side",
     "wof:parent_id": 1947304129,
     "wof:placetype": "venue",
     "wof:repo": "sfomuseum-data-wayfinding",
     "wof:superseded_by": [],
-    "wof:supersedes": []
+    "wof:supersedes": [
+      1914666661
+    ]
   },
   "bbox": [
-    -122.38897517491237,
-    37.61742634977798,
-    -122.38897517491237,
-    37.61742634977798
+    -122.388975,
+    37.617426,
+    -122.388975,
+    37.617426
   ],
-  "geometry": {"coordinates":[-122.38897517491237,37.61742634977798],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.388975,37.617426]}
 }

@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.389533,37.616634,-122.389533,37.616634",
-    "geom:latitude": 37.616633541105905,
-    "geom:longitude": -122.38953267256562,
+    "geom:latitude": 37.616634,
+    "geom:longitude": -122.389533,
     "millsfield:wayfinding_detail": "ITB",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -40,7 +40,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1672858747,
-    "wof:geomhash": "d45f8450fb5650071f9448ace20759ed",
+    "wof:geomhash": "11e0888175c7557c1d8d941bfd20ae9d",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791965,
@@ -64,7 +64,7 @@
       }
     ],
     "wof:id": 1796982275,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain International Terminal G Station",
     "wof:parent_id": 1729791965,
     "wof:placetype": "venue",
@@ -78,10 +78,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.38953267256562,
-    37.616633541105905,
-    -122.38953267256562,
-    37.616633541105905
+    -122.389533,
+    37.616634,
+    -122.389533,
+    37.616634
   ],
-  "geometry": {"coordinates":[-122.38953267256562,37.616633541105905],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.389533,37.616634]}
 }

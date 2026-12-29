@@ -1,5 +1,5 @@
 {
-  "id": 1914666857,
+  "id": 1947339367,
   "type": "Feature",
   "properties": {
     "date:inception_lower": "2024-11-05",
@@ -8,8 +8,8 @@
     "edtf:inception": "2024-11-05",
     "geom:area": 0,
     "geom:bbox": "-122.385570,37.615269,-122.385570,37.615269",
-    "geom:latitude": 37.61526896102093,
-    "geom:longitude": -122.38556950061454,
+    "geom:latitude": 37.615269,
+    "geom:longitude": -122.38557,
     "millsfield:wayfinding_detail": "HMT1",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 1,
@@ -41,7 +41,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1721353665,
-    "wof:geomhash": "fb5430c7483c3aad464fd58e0abb0d9b",
+    "wof:geomhash": "3bdfe5313191de2014769d0a3b3b17f8",
     "wof:hierarchy": [
       {
         "building_id": 1947304067,
@@ -68,7 +68,7 @@
     ],
     "wof:id": 1947339367,
     "wof:label": "AirTrain Harvey Milk Terminal 1 Red Line (2024-11-05)",
-    "wof:lastmodified": 1750112845,
+    "wof:lastmodified": 1798585699,
     "wof:name": "AirTrain Harvey Milk Terminal 1 Red Line",
     "wof:parent_id": 1947304067,
     "wof:placetype": "custom",
@@ -82,10 +82,10 @@
     ]
   },
   "bbox": [
-    -122.38556950061454,
-    37.61526896102093,
-    -122.38556950061454,
-    37.61526896102093
+    -122.38557,
+    37.615269,
+    -122.38557,
+    37.615269
   ],
-  "geometry": {"coordinates":[-122.38556950061454,37.61526896102093],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.38557,37.615269]}
 }

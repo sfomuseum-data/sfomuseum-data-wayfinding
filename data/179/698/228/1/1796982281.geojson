@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.401207,37.628199,-122.401207,37.628199",
-    "geom:latitude": 37.628199414930066,
-    "geom:longitude": -122.40120745714829,
+    "geom:latitude": 37.628199,
+    "geom:longitude": -122.401207,
     "millsfield:wayfinding_detail": "RCC",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -40,7 +40,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1672858749,
-    "wof:geomhash": "a053dda52d88cc2f6cafcefe9344a20c",
+    "wof:geomhash": "3219ecb1f0b9c3456bed27beab525f48",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791943,
@@ -64,7 +64,7 @@
       }
     ],
     "wof:id": 1796982281,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain Rental Car Center Station",
     "wof:parent_id": 1729791943,
     "wof:placetype": "venue",
@@ -78,10 +78,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.40120745714829,
-    37.628199414930066,
-    -122.40120745714829,
-    37.628199414930066
+    -122.401207,
+    37.628199,
+    -122.401207,
+    37.628199
   ],
-  "geometry": {"coordinates":[-122.40120745714829,37.628199414930066],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.401207,37.628199]}
 }

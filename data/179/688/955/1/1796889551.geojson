@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.393430,37.613392,-122.393430,37.613392",
-    "geom:latitude": 37.61339241103115,
-    "geom:longitude": -122.39342999096262,
+    "geom:latitude": 37.613392,
+    "geom:longitude": -122.39343,
     "millsfield:wayfinding_detail": "GHH",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -42,7 +42,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671674940,
-    "wof:geomhash": "a1f261894d240341716fb63292369ab6",
+    "wof:geomhash": "ac5bbe14f96b4bb31afb9500b9f5fc2c",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791967,
@@ -66,7 +66,7 @@
       }
     ],
     "wof:id": 1796889551,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain Grand Hyatt Hotel Blue Line",
     "wof:parent_id": 1729791967,
     "wof:placetype": "venue",
@@ -80,10 +80,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.39342999096262,
-    37.61339241103115,
-    -122.39342999096262,
-    37.61339241103115
+    -122.39343,
+    37.613392,
+    -122.39343,
+    37.613392
   ],
-  "geometry": {"coordinates":[-122.39342999096262,37.61339241103115],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.39343,37.613392]}
 }

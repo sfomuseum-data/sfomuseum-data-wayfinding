@@ -8,8 +8,8 @@
     "edtf:inception": "",
     "geom:area": 0,
     "geom:bbox": "-122.401286,37.628183,-122.401286,37.628183",
-    "geom:latitude": 37.628183439058354,
-    "geom:longitude": -122.40128570598473,
+    "geom:latitude": 37.628183,
+    "geom:longitude": -122.401286,
     "millsfield:wayfinding_detail": "RCC",
     "millsfield:wayfinding_kind": "ATR",
     "mz:is_current": 0,
@@ -42,7 +42,7 @@
     ],
     "wof:country": "US",
     "wof:created": 1671820691,
-    "wof:geomhash": "338b822afa17d531de6c09308a9212f7",
+    "wof:geomhash": "dfd0fd7d469efc266a1e882ef913aa0c",
     "wof:hierarchy": [
       {
         "arcade_id": 1729791943,
@@ -66,7 +66,7 @@
       }
     ],
     "wof:id": 1796903633,
-    "wof:lastmodified": 1737577415,
+    "wof:lastmodified": 1798584102,
     "wof:name": "AirTrain Rental Car Center Blue Line (Inbound)",
     "wof:parent_id": 1729791943,
     "wof:placetype": "venue",
@@ -80,10 +80,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.40128570598473,
-    37.628183439058354,
-    -122.40128570598473,
-    37.628183439058354
+    -122.401286,
+    37.628183,
+    -122.401286,
+    37.628183
   ],
-  "geometry": {"coordinates":[-122.40128570598473,37.628183439058354],"type":"Point"}
+  "geometry": {"type":"Point","coordinates":[-122.401286,37.628183]}
 }
